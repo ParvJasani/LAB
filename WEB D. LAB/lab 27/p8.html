@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <section class="bg-slate-800/60 p-6 rounded-2xl border border-slate-800 text-center">
+        <span class="text-xs font-bold uppercase tracking-widest text-slate-400 block mb-4">Exercise 8: Interactive CSS Filters</span>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div>
+                <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?w=400&auto=format&fit=crop&q=80" class="w-full h-36 object-cover rounded-xl grayscale hover:grayscale-0 transition duration-500">
+                <span class="text-xs text-slate-400 mt-2 block">Grayscale (Hover to color)</span>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&auto=format&fit=crop&q=80" class="w-full h-36 object-cover rounded-xl sepia hover:sepia-0 transition duration-500">
+                <span class="text-xs text-slate-400 mt-2 block">Sepia (Hover to clear)</span>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&auto=format&fit=crop&q=80" class="w-full h-36 object-cover rounded-xl invert hover:invert-0 transition duration-500">
+                <span class="text-xs text-slate-400 mt-2 block">Invert (Hover to normal)</span>
+            </div>
+        </div>
+    </section>
+  </body>
+</html>
+
