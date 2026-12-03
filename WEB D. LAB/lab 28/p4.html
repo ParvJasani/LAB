@@ -6,14 +6,51 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
   <body>
-    <div class="bg-black">
-        <h1 class="text-3xl text-gray-50 ps-10 pt-5">
-            Site title
-        </h1>
-        <h1 class="text-xl text-gray-50 pb-30 ps-10">
-            Fixed-1-column #2 layout
-        </h1>
-    </div>
+    <section id="layout-4" class="layout-panel bg-white p-1 ">
+      <div class="bg-white border border-slate-300 max-w-2xl mx-auto rounded-lg overflow-hidden font-mono">
+          <header class="bg-[#2b2b2b] text-white p-6">
+              <h1 class="text-2xl font-bold tracking-wider">site title</h1>
+              <p class="text-xs text-slate-400 mt-1">fixed 1-column #2 layout (basic)</p>
+          </header>
+
+          <div class="p-6 grid grid-cols-1 md:grid-cols-3 gap-6 text-xs text-slate-700">
+              <div>
+                  <h4 class="font-bold text-slate-900 mb-2">leftColumn</h4>
+                  <div class="space-y-1 text-red-700 underline font-medium mb-3">
+                      <div>Link Item</div>
+                      <div>Link Item</div>
+                      <div>Link Item</div>
+                  </div>
+                  <p class="leading-relaxed">
+                      Augur et fulgente decorus arcu Phoebus acceptusque novem Camenis.
+                  </p>
+              </div>
+
+              <div class="md:col-span-2 space-y-4">
+                  <h3 class="text-base font-bold text-slate-900">centerColumn</h3>
+                  <p class="leading-relaxed">
+                      Augur et fulgente decorus arcu Phoebus acceptusque novem Camenis, qui salutari levat arte fessos corporis artus.
+                  </p>
+                  <h4 class="text-sm font-bold text-slate-900">Header 2</h4>
+                  <span class="text-red-700 underline font-medium">Link Item</span>
+                  <ul class="list-disc pl-5 space-y-1">
+                      <li>List Item</li>
+                      <li>List Item</li>
+                      <li>List Item</li>
+                  </ul>
+               
+                  <div class="bg-slate-100 p-4 border border-slate-200 text-slate-600 rounded">
+                      <span class="font-bold block mb-1">blockquote</span>
+                      Augur et fulgente decorus arcu Phoebus acceptusque novem Camenis.
+                  </div>
+              </div>
+          </div>
+
+          <footer class="border-t border-slate-200 p-4 text-center text-xs text-red-700 underline space-x-3">
+              <a href="#">XHTML</a> | <a href="#">CSS</a> | <a href="#">WCAG</a> | <a href="#">The CSS Tinderbox</a>
+          </footer>
+      </div>
+  </section>
   </body>
 </html>
 

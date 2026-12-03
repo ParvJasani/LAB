@@ -1,0 +1,110 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div class="border p-5 m-5 bg-blue-400 size-fit hover:bg-red-500 hover:scale-140 hover:duration-150">hover it</div>
+
+    <div class="bg-black w-100 h-30">
+        <div class="p-5  opacity-0  hover:opacity-500 size-50 duration-1000 text-red-500">Parv Jasani</div>
+    </div>
+
+    <div class="pt-5">
+        <img class="hover:scale-110 ps-10 duration-100"
+            src="data:image/jpeg;base64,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">
+    </div>
+
+    <div class="">
+        <div>
+            <div class="not-prose isolate">
+                <figure
+                    class="flex flex-col gap-1 rounded-xl bg-gray-950/5 p-1 inset-ring inset-ring-gray-950/5 dark:bg-white/10 dark:inset-ring-white/10">
+                    <div
+                        class="not-prose overflow-auto rounded-lg bg-white outline outline-white/5 dark:bg-gray-950/50 p-8">
+                        <div class="flex items-center justify-center"><button type="button"
+                                class="inline-flex cursor-not-allowed items-center rounded-md bg-indigo-500 px-4 py-2 text-sm leading-6 font-semibold text-white transition duration-150 ease-in-out hover:bg-indigo-400"
+                                disabled=""><svg class="mr-3 -ml-1 size-5 animate-spin text-white"
+                                    xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor"
+                                        stroke-width="4"></circle>
+                                    <path class="opacity-75" fill="currentColor"
+                                        d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z">
+                                    </path>
+                                </svg>Processing…</button></div>
+                    </div>
+                    <div>
+                        <div
+                            class="rounded-xl bg-gray-950 in-data-stack:mt-0 in-data-stack:rounded-none in-[figure]:-mx-1 in-[figure]:-mb-1 in-data-stack:[:first-child&gt;&amp;]:rounded-t-xl in-data-stack:[:first-child&gt;&amp;]:*:rounded-t-xl in-data-stack:[:last-child&gt;&amp;]:rounded-b-xl in-data-stack:[:last-child&gt;&amp;]:*:rounded-b-xl">
+                            <div
+                                class="rounded-xl p-1 text-sm scheme-dark in-data-stack:rounded-none dark:bg-white/5 dark:inset-ring dark:inset-ring-white/10 in-data-stack:dark:inset-ring-0 not-prose">
+                                <div class="relative"></div>
+                                <div
+                                    class="*:flex *:*:shrink-0 *:*:grow *:overflow-auto *:rounded-lg *:bg-white/10! *:p-5 dark:*:bg-white/5! **:[.line]:isolate **:[.line]:block **:[.line]:not-last:min-h-lh *:inset-ring *:inset-ring-white/10 dark:*:inset-ring-white/5 *:*:max-w-none">
+                                    <pre class="shiki tailwindcss-theme"
+                                        style="background-color:transparent;color:var(--color-slate-50)"
+                                        tabindex="0"><code><span class="line"><span style="color:var(--color-slate-400)"></div>
+    </div>
+
+    <div>
+        <div>
+            <div class="not-prose isolate">
+                <figure
+                    class="flex flex-col gap-1 rounded-xl bg-gray-950/5 p-1 inset-ring inset-ring-gray-950/5 dark:bg-white/10 dark:inset-ring-white/10">
+                    <div
+                        class="not-prose overflow-auto rounded-lg bg-white outline outline-white/5 dark:bg-gray-950/50 p-8">
+                        <div class="flex justify-center">
+                            <div
+                                class="-lg flex size-10 animate-bounce items-center justify-center rounded-full bg-white p-2 ring-1 ring-gray-900/5 dark:bg-white/5 dark:ring-white/20">
+                                <svg class="size-6 text-violet-500" fill="none" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                                </svg></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div
+                            class="rounded-xl bg-gray-950 in-data-stack:mt-0 in-data-stack:rounded-none in-[figure]:-mx-1 in-[figure]:-mb-1 in-data-stack:[:first-child&gt;&amp;]:rounded-t-xl in-data-stack:[:first-child&gt;&amp;]:*:rounded-t-xl in-data-stack:[:last-child&gt;&amp;]:rounded-b-xl in-data-stack:[:last-child&gt;&amp;]:*:rounded-b-xl">
+                            
+                        </div>
+                    </div>
+                </figure>
+            </div>
+    </div>
+    <div><div class="not-prose isolate"><figure class="flex flex-col gap-1  bg-gray-950/5 p-1 inset-ring inset-ring-gray-950/5 dark:bg-white/10 dark:inset-ring-white/10"><div class="not-prose overflow-auto rounded-lg bg-white outline outline-white/5 dark:bg-gray-950/50 p-8"><div class="flex items-center justify-center"><span class="relative inline-flex"><button type="button" class="inline-flex cursor-not-allowed items-center rounded-md bg-white px-4 py-2 text-sm leading-6 font-semibold text-sky-500 ring-1 ring-gray-900/10 transition duration-150 ease-in-out dark:bg-white/5 dark:ring-white/20" disabled="">Transactions</button><span class="absolute top-0 right-0 -mt-1 -mr-1 flex size-3"><span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-sky-400 opacity-75"></span><span class="relative inline-flex size-3 rounded-full bg-sky-500"></span></span></span></div></div><div><div class="rounded-xl bg-gray-950 in-data-stack:mt-0 in-data-stack:rounded-none in-[figure]:-mx-1 in-[figure]:-mb-1 in-data-stack:[:first-child&gt;&amp;]:rounded-t-xl in-data-stack:[:first-child&gt;&amp;]:*:rounded-t-xl in-data-stack:[:last-child&gt;&amp;]:rounded-b-xl in-data-stack:[:last-child&gt;&amp;]:*:rounded-b-xl"><div class="rounded-xl p-1 text-sm scheme-dark in-data-stack:rounded-none dark:bg-white/5 dark:inset-ring dark:inset-ring-white/10 in-data-stack:dark:inset-ring-0 not-prose"><div class="relative"></div><div class="*:flex *:*:shrink-0 *:*:grow *:overflow-auto *:rounded-lg *:bg-white/10! *:p-5 dark:*:bg-white/5! **:[.line]:isolate **:[.line]:block **:[.line]:not-last:min-h-lh *:inset-ring *:inset-ring-white/10 dark:*:inset-ring-white/5 *:*:max-w-none"><pre class="shiki tailwindcss-theme" style="background-color:transparent;color:var(--color-slate-50)" tabindex="0"></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </figure>
+            </div>
+        </div>
+        <section class="bg-slate-800/60 p-6 rounded-2xl border border-slate-800 text-center">
+           
+            <div class="flex justify-center items-center gap-6">
+                <div class="w-10 h-10 border-4 border-indigo-500 border-t-transparent rounded-full animate-spin"></div>
+            </div>
+        </section>
+        <section class="bg-slate-800/60 p-6 rounded-2xl text-center">
+
+            <button class="group relative overflow-hidden bg-rose-600
+                   text-white px-8 py-3 rounded-xl font-bold">
+
+                Click Me
+
+                <span class="absolute inset-0 m-auto w-0 h-0
+                     rounded-full bg-white/40
+                     group-active:w-40 group-active:h-40
+                     transition-all duration-500">
+                </span>
+
+            </button>
+
+        </section>
+</body>
+
+</html>
